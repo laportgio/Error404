@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>Error 404</title>
+
+    <meta name="description" content="Trabalho final em LAB3">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Hind:wght@400;500;600&family=Bitcount+Grid+Single:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.HP+RANK.css">
+</head>
+
+<body>
+
+<!-- NAVEGAÇÃO -->
+<header>
+    <nav aria-label="Navegação principal">
+        <a href="#home" id="n-home" class="on">Início</a>
+        <a href="#ranking" id="n-rank">Ranking</a>
+    </nav>
+</header>
+
+<!-- PÁGINA INICIAL -->
+<main id="home" class="page on">
+
+    <!-- INTRODUÇÃO -->
+    <section class="hero" role="img" aria-label="Silhueta de uma cabeça aberta com uma pessoa a subir escadas"></section>
+
+    <section class="wrap intro">
+        <h1>O fim da realidade comum</h1>
+
+        <p>
+            Um colapso epistémico é o estágio crítico em que uma sociedade perde a sua base comum de realidade e os mecanismos coletivos para decidir o que é verdadeiro ou falso.
+        </p>
+    </section>
+
+    <!-- DICIONÁRIO -->
+    <section class="band dic">
+        <div class="wrap">
+
+            <h2>Dicionário</h2>
+
+            <div class="cards2">
+
+                <article class="paper">
+                    <h3>“Colapso”</h3>
+
+                    <p>
+                        Colapso significa uma queda brusca, falha repentina, paralisação ou ruína de algo — seja um sistema, uma estrutura física, a economia ou o organismo.
+                    </p>
+                </article>
+
+                <article class="paper">
+                    <h3>“Epistémico”</h3>
+
+                    <p>
+                        Epistémico significa aquilo que diz respeito ao conhecimento, à cognição ou à epistemologia. Vem do grego <em>episteme</em>, que significa conhecimento fundamentado ou saber.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SINAIS NO DIA A DIA -->
+    <section class="band">
+        <div class="wrap">
+
+            <h2>Sinais no dia a dia</h2>
+
+            <div class="sinais">
+
+                <article class="sig">
+                    <h3>“Ninguém acredita em nada”</h3>
+
+                    <p>
+                        Quando surge uma notícia grave ou um vídeo comprometedor e a reação imediata das pessoas não é procurar a fonte, mas dizer "isso foi feito por IA", "é montagem" ou "é tudo manipulado".
+                    </p>
+                </article>
+
+                <article class="sig">
+                    <h3>Discussões sem base em comum</h3>
+
+                    <p>
+                        Tentar debater um tema atual (política, saúde, economia) com familiares ou amigos e perceber que não estão apenas a discordar de opiniões, mas a partir de factos completamente opostos.
+                    </p>
+                </article>
+
+                <article class="sig">
+                    <h3>Fadiga de verificação</h3>
+
+                    <p>
+                        Sentires exaustão mental ao tentar confirmar se uma imagem, áudio ou notícia é verdadeira, acabando por desistir de procurar a origem da informação.
+                    </p>
+                </article>
+
+                <article class="sig">
+                    <h3>A verdade medida pela emoção</h3>
+
+                    <p>
+                        Os factos deixam de importar porque o critério para validar uma história passa a ser puramente emocional e identitário. As pessoas partilham conteúdos porque reforçam preconceitos ou validam a visão de mundo do seu grupo.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- KIT DE SOBREVIVÊNCIA MENTAL -->
+    <section class="band kit">
+        <div class="wrap">
+
+            <h2>Kit de sobrevivência mental</h2>
+
+            <div class="box">
+
+                <button class="item" id="i-esf" data-r="esf">
+                    <img src="imagens/esfregão.png" alt="Esfregão">
+                </button>
+
+                <button class="item" id="i-bal" data-r="bal">
+                    <img src="imagens/balança.png" alt="Balança">
+                </button>
+
+                <button class="item" id="i-jor" data-r="jor">
+                    <img src="imagens/jornal.png" alt="Jornais">
+                </button>
+
+                <button class="item" id="i-cro" data-r="cro">
+                    <img src="imagens/cronometro.png" alt="Cronómetro">
+                </button>
+
+                <p class="hint">Clica num objeto para abrir a regra</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERAÇÃO: JOGAR -->
+    <section class="play" id="play">
+
+        <h2>Jogar?</h2>
+
+        <button class="pbtn" id="sim"
+                style="left:calc(50% - 170px); top:240px"
+                onclick="window.location.href='index.hack.html'">
+            Sim
+        </button>
+
+        <button class="pbtn" id="nao"
+                style="left:calc(50% + 30px); top:240px">
+            Não
+        </button>
+
+        <div id="msg" aria-live="polite"></div>
+
+    </section>
+
+</main>
+
+<!-- PÁGINA DO RANKING -->
+<main id="ranking" class="page">
+
+    <section class="wrap">
+
+        <h1>Pódio da UA</h1>
+
+        <!-- PÓDIO -->
+        <div class="stage">
+
+            <div class="col p2">
+                <div class="nm">Pessoa 2</div>
+                <div class="blk">2º</div>
+            </div>
+
+            <div class="col p1">
+                <div class="nm">Pessoa 1</div>
+                <div class="blk">1º</div>
+            </div>
+
+            <div class="col p3">
+                <div class="nm">Pessoa 3</div>
+                <div class="blk">3º</div>
+            </div>
+
+        </div>
+
+        <!-- TABELA DE CLASSIFICAÇÃO -->
+        <table>
+
+            <thead>
+            <tr>
+                <th scope="col">Posição</th>
+                <th scope="col">Pessoa</th>
+                <th scope="col">Tempo</th>
+            </tr>
+            </thead>
+
+            <tbody id="tb">
+            <!-- Dados inseridos através de JavaScript -->
+            </tbody>
+
+        </table>
+
+    </section>
+
+</main>
+
+<!-- JANELA MODAL -->
+<div class="ov" id="ov">
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="ot" aria-describedby="od">
+
+        <div class="tag">REGRA</div>
+
+        <h3 id="ot"></h3>
+
+        <p id="od"></p>
+
+        <button id="oc">Fechar</button>
+
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.HP+RANK.js"></script>
+
+</body>
+</html>

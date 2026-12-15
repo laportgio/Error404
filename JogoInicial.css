@@ -1,0 +1,312 @@
+
+/* =====================================
+   1. CONFIGURAÇÕES GERAIS
+===================================== */
+
+:root {
+    --amar: #f5ff30;
+    --rosa: #fb52a1;
+    --laranja: #ff8a17;
+    --roxo: #7d2d90;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Hind', system-ui, sans-serif;
+    color: #fff;
+}
+
+
+/* =====================================
+   2. FUNDO DA PÁGINA
+===================================== */
+
+.moldura {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+
+    background-image: url("imagens/interface.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/* =====================================
+   3. BOTÃO SAIR
+===================================== */
+
+.sair {
+    position: absolute;
+    top: 22px;
+    right: 26px;
+    z-index: 5;
+
+    font-family: 'Bitcount Grid Single', monospace;
+    font-size: 1.6rem;
+
+    color: #000;
+    background: var(--amar);
+
+    border: 3px solid #000;
+    border-radius: 30px;
+
+    padding: .1rem 2.2rem;
+    text-decoration: none;
+
+    box-shadow: 6px 6px 0 #000;
+}
+
+.sair:active {
+    box-shadow: 2px 2px 0 #000;
+    transform: translate(3px, 3px);
+}
+
+
+/* =====================================
+   4. HUD - INFORMAÇÕES DO JOGADOR
+===================================== */
+
+.hud {
+    position: absolute;
+    top: 84px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+
+    gap: .4rem 2rem;
+
+    max-width: 96%;
+    padding: .8rem 1.4rem;
+
+    border: 2px solid var(--amar);
+    border-radius: 14px;
+
+    font-family: 'Bitcount Grid Single', monospace;
+    font-size: clamp(.8rem, 1.6vw, 1.35rem);
+
+    white-space: nowrap;
+}
+
+.hud b {
+    font-weight: 400;
+}
+
+
+/* =====================================
+   5. VIDAS E CORAÇÕES
+===================================== */
+
+.vidas {
+    display: flex;
+    align-items: center;
+    gap: .3rem;
+}
+
+.heart {
+    display: inline-block;
+
+    width: 30px;
+    height: 27px;
+
+    background:
+            url("imagens/coração.png")
+            center / contain no-repeat;
+}
+
+
+/* =====================================
+   6. PAINÉIS
+===================================== */
+
+.painel {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 150px 1rem 1rem;
+}
+
+.painel.on {
+    display: flex;
+}
+
+
+/* =====================================
+   7. CAIXA DE CONTEÚDO
+===================================== */
+
+.caixa {
+    width: min(560px, 100%);
+
+    padding: 1.6rem 2rem 1.8rem;
+
+    text-align: center;
+    background: var(--roxo);
+
+    border: 6px solid var(--amar);
+    border-radius: 26px;
+
+    box-shadow:
+            0 0 0 6px var(--rosa),
+            0 0 0 12px var(--amar),
+            0 0 0 28px rgba(60,20,80,.65);
+}
+
+
+/* Título */
+
+.caixa h1 {
+    font-family: 'Bitcount Grid Single', monospace;
+    font-weight: 400;
+
+    color: var(--laranja);
+    font-size: clamp(1.4rem, 3vw, 2rem);
+
+    margin-bottom: .8rem;
+}
+
+
+/* Parágrafos */
+
+.caixa p {
+    font-size: .95rem;
+    line-height: 1.45;
+
+    margin-bottom: 1rem;
+}
+
+
+/* Nome do jogador */
+
+.nomeJ {
+    color: var(--amar);
+}
+
+
+/* =====================================
+   8. CAMPO DO NOME
+===================================== */
+
+input {
+    display: block;
+
+    width: min(270px, 100%);
+    margin: .6rem auto .4rem;
+
+    background: var(--amar);
+    color: #4a4a00;
+
+    border: 2px solid #000;
+    border-radius: 10px;
+
+    padding: .5rem .8rem;
+
+    text-align: center;
+
+    font-family: 'Bitcount Grid Single', monospace;
+    font-size: 1.2rem;
+
+    box-shadow: 0 3px 0 rgba(0,0,0,.4);
+}
+
+input::placeholder {
+    color: #6e7a00;
+}
+
+input:focus {
+    outline: 3px solid var(--rosa);
+}
+
+
+/* =====================================
+   9. AVISO DE ERRO
+===================================== */
+
+.aviso {
+    min-height: 1.3em;
+
+    color: var(--amar);
+    font-size: .85rem !important;
+
+    margin: .2rem 0 .6rem !important;
+}
+
+
+/* =====================================
+   10. BOTÕES
+===================================== */
+
+.btn {
+    font-family: 'Hind', sans-serif;
+    font-weight: 600;
+    font-size: .95rem;
+
+    color: #000;
+    background: var(--laranja);
+
+    border: 3px solid #fff;
+    border-radius: 30px;
+
+    padding: .4rem 1.2rem;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 0 var(--rosa);
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 var(--rosa);
+}
+
+
+/* =====================================
+   11. RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .hud {
+        top: 70px;
+        gap: .3rem 1rem;
+        white-space: normal;
+    }
+
+    .painel {
+        padding-top: 170px;
+    }
+
+    .caixa {
+        padding: 1.2rem 1.2rem 1.4rem;
+    }
+
+    .sair {
+        font-size: 1.2rem;
+        padding: .1rem 1.4rem;
+    }
+
+}

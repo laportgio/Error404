@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Error 404 – Início do jogo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Bitcount+Grid+Single:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="JogoInicial.css">
+</head>
+
+<body>
+
+<div class="moldura">
+
+  <!-- BOTÃO SAIR -->
+  <a class="sair" id="btnSair" href="index.HomePage.html">
+    Sair
+  </a>
+
+  <!-- HUD -->
+  <div class="hud">
+
+    <span>Fase: <b id="hFase">0/3</b></span>
+
+    <span>Pontos: <b id="hPontos">0000</b></span>
+
+    <span>Combo: <b id="hCombo">x0</b></span>
+
+    <span class="vidas">
+                Vidas:
+                <i class="heart"></i>
+                <i class="heart"></i>
+                <i class="heart"></i>
+            </span>
+
+    <span>Cura: <b id="hCura">0%</b></span>
+
+  </div>
+
+  <!-- PASSO 1: NOME DO JOGADOR -->
+  <section class="painel on" id="passoNome">
+
+    <div class="caixa">
+
+      <h1>Novo jogador</h1>
+
+      <p>
+        Como te chamas? O teu nome vai aparecer no ranking!
+      </p>
+
+      <input
+              id="nome"
+              type="text"
+              maxlength="14"
+              placeholder="O teu nome"
+              autocomplete="off"
+      >
+
+      <p class="aviso" id="aviso"></p>
+
+      <button class="btn" id="btnEntrar" type="button">
+        Entrar
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PASSO 2: CONTEXTO E EXPLICAÇÃO -->
+  <section class="painel" id="passoHistoria">
+
+    <div class="caixa">
+
+      <h1>06:07 da manhã</h1>
+
+      <p>
+        Não consegues dormir e o feed não para:
+        dietas milagrosas, receitas, fim do mundo, memes.
+      </p>
+
+      <p>
+        De repente o ecrã trava: ERROR 404.
+        O teu filtro de verdade desapareceu e já não sabes
+        em que acreditar. Isto chama-se colapso epistémico.
+      </p>
+
+      <p>
+        <strong class="nomeJ">Nome</strong>,
+        tens de hackear a tua própria mente.
+        Três fases: ruído, dúvida e clareza.
+      </p>
+
+      <button class="btn" id="btnFase1" type="button">
+        Entrar na minha cabeça
+      </button>
+
+    </div>
+
+  </section>
+
+</div>
+
+<script src="jogoJogoInicial.js"></script>
+
+</body>
+</html>

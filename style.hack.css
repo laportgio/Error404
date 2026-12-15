@@ -1,0 +1,368 @@
+
+/* ========================================
+   1. CONFIGURAÇÕES GERAIS
+======================================== */
+
+:root {
+    --verde: #0fbf3a;
+    --vermelho: #ff1a1a;
+    --rosa: #fb52a1;
+    --laranja: #ff8a17;
+    --lima: #bff520;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background: #000;
+    color: var(--verde);
+
+    font-family: 'Bitcount Grid Single', 'Courier New', monospace;
+
+    overflow: hidden;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   2. CABEÇALHO
+======================================== */
+
+header {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 72px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 1rem;
+    padding: 0 5%;
+
+    border-bottom: 4px solid var(--verde);
+
+    background: #000;
+
+    z-index: 5000;
+}
+
+.erro {
+    color: var(--vermelho);
+
+    font-size: clamp(1.1rem, 2.6vw, 1.9rem);
+    letter-spacing: .05em;
+}
+
+.ativo {
+    color: var(--verde);
+
+    font-size: clamp(.8rem, 2vw, 1.5rem);
+
+    text-align: right;
+}
+
+
+/* ========================================
+   3. ECRÃ PRINCIPAL
+======================================== */
+
+#ecra {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ========================================
+   4. TERMINAL
+======================================== */
+
+#terminal {
+    position: absolute;
+
+    top: 130px;
+    left: 5%;
+
+    width: 60%;
+
+    font-size: clamp(.7rem, 1.3vw, 1rem);
+    line-height: 1.35;
+}
+
+#terminal p {
+    display: none;
+
+    margin-bottom: .9rem;
+
+    text-transform: uppercase;
+}
+
+#terminal p.vis {
+    display: block;
+}
+
+#terminal p::after {
+    content: "▌";
+
+    animation: blink .6s steps(1) infinite;
+}
+
+#terminal p.feito::after {
+    content: "";
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+
+/* ========================================
+   5. BARRAS DE PROGRESSO
+======================================== */
+
+#barras {
+    position: absolute;
+
+    left: 5%;
+    right: 5%;
+    bottom: 14%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: .7rem;
+
+    z-index: 1;
+}
+
+.barra {
+    position: relative;
+
+    height: 38px;
+
+    border: 3px solid var(--verde);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 .8rem;
+
+    font-size: .85rem;
+
+    overflow: hidden;
+}
+
+.fill {
+    position: absolute;
+
+    left: 0;
+    top: 30%;
+
+    height: 40%;
+    width: 0;
+
+    background: var(--lima);
+
+    box-shadow: 0 0 12px 4px rgba(191,245,32,.8);
+
+    transition: width .05s linear;
+}
+
+.lbl,
+.pct {
+    position: relative;
+    z-index: 1;
+
+    color: var(--verde);
+}
+
+
+/* ========================================
+   6. POP-UPS
+======================================== */
+
+.pop {
+    position: absolute;
+
+    max-width: min(380px, 82vw);
+
+    background: #000;
+
+    border: 3px solid;
+
+    padding: 1.1rem 1.2rem;
+
+    line-height: 1.7;
+    font-size: .8rem;
+
+    animation: entra .18s steps(3);
+
+    text-transform: none;
+}
+
+@keyframes entra {
+    from {
+        transform: scale(.6);
+        opacity: 0;
+    }
+}
+
+.pop b {
+    font-weight: 700;
+}
+
+.laranja {
+    border-color: var(--laranja);
+    color: var(--laranja);
+}
+
+.rosa {
+    border-color: var(--rosa);
+    color: var(--rosa);
+}
+
+.lima {
+    border-color: var(--lima);
+    color: var(--lima);
+    font-size: .85rem;
+}
+
+.lima b {
+    color: #eaffa0;
+}
+
+
+/* ALERTAS VERMELHOS */
+
+.vermelho {
+    border: 3px solid var(--vermelho);
+
+    color: var(--vermelho);
+
+    padding: 0;
+    min-width: 230px;
+
+    box-shadow:
+            0 0 14px 3px rgba(255,26,26,.85),
+            inset 0 0 8px rgba(255,26,26,.6);
+
+    animation:
+            entra .18s steps(3),
+            pisca 2.4s infinite;
+}
+
+.vermelho .tit {
+    border-bottom: 2px solid var(--vermelho);
+
+    padding: .15rem .6rem;
+
+    font-size: .75rem;
+
+    text-transform: uppercase;
+}
+
+.vermelho .corpo {
+    padding: 1.1rem .9rem 1.3rem;
+
+    font-size: .95rem;
+
+    text-transform: uppercase;
+}
+
+@keyframes pisca {
+    0%, 92%, 100% {
+        opacity: 1;
+    }
+
+    94% {
+        opacity: .55;
+    }
+
+    96% {
+        opacity: 1;
+    }
+
+    98% {
+        opacity: .7;
+    }
+}
+
+
+/* ========================================
+   7. ECRÃ FINAL
+======================================== */
+
+#final {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0,0,0,.85);
+
+    z-index: 6000;
+
+    color: var(--lima);
+
+    font-size: clamp(1.2rem, 4vw, 2.6rem);
+
+    text-align: center;
+
+    text-shadow: 0 0 14px var(--lima);
+
+    padding: 1rem;
+}
+
+#final.on {
+    display: flex;
+}
+
+
+/* ========================================
+   8. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 600px) {
+
+    header {
+        height: 72px;
+        padding: 0 3%;
+    }
+
+    #terminal {
+        width: 90%;
+        top: 100px;
+    }
+
+    .barra {
+        font-size: .65rem;
+        height: 32px;
+    }
+
+    .pop {
+        max-width: 82vw;
+    }
+
+}
